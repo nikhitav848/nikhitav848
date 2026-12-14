@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Nikhita 👋
 
-<!--
-**nikhitav848/nikhitav848** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science Engineering student and an aspiring software and data professional. I enjoy learning how to solve problems with code and understand data.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Programming:** Python
+- **Database:** SQL
+- **Data:** Data Analytics, Power BI
+- **Core concepts:** Data Structures and Algorithms (DSA)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently
+- Strengthening my DSA and problem-solving skills
+- Building projects in Python, SQL and Power BI
+- Learning to collaborate on GitHub
+
+## 📫 Connect with me
+[LinkedIn](https://www.linkedin.com/in/your-name)
